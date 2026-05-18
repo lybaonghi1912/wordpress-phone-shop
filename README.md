@@ -36,6 +36,8 @@ The website includes custom PHP templates, custom CSS styling, and JavaScript in
 ---
 
 ## Folder Structure
+
+```txt
 astra-child/
 ├── assets/
 │   ├── css/
